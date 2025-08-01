@@ -1,0 +1,46 @@
+body{
+  background-color: rgba(255, 170, 0, 0.732);
+}
+.todo-continer{
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 10px;
+  border: 3px solid #ccc;
+  border-radius: 10px;
+  background-color: #4b4848;
+  box-shadow: 3 4px 4px rgb(0, 0, 0, 0.1);
+
+}
+h1{
+  color: olive;
+  text-align: center;
+}
+.input-sectio{
+  display: flex;
+  margin-bottom: 10px;
+
+}
+.input-field{
+  flex: 1;
+  padding: 8px;
+  margin-right: 10px;
+  border-radius: 10px 0 10px 0;
+  border: 1px solid #ffcc66;
+
+}
+.add-btn, .update-btn, .cancle-btn{
+  padding: 8px;
+  border: none;
+  border-radius: 10px 0 10px 0;
+  cursor: pointer;
+  background-color: #ffcc66;
+  color: black;
+  font-size: 20px;
+
+}
+.add-btn:hover, .update-btn:hover, .cancle-btn:hover{
+  background-color: #000000;
+  color: #ffcc66;
+  border: 1px solid #ffcc66;
+
+}
